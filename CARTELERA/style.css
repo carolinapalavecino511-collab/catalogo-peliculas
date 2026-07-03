@@ -1,0 +1,192 @@
+/* 
+   ESTILOS GENERALES
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+/* 
+   ENCABEZADO
+*/
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* 
+   TITULOS
+*/
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    color: #2c3e50;
+}
+
+/* 
+   FORMULARIO
+   */
+
+form {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px lightgray;
+}
+
+/* 
+   LABELS
+*/
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* 
+   INPUTS
+ */
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+/* 
+   SELECT
+*/
+
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/* 
+   TEXTAREA
+*/
+
+textarea {
+    width: 100%;
+    padding: 8px;
+    resize: vertical;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+/* 
+   BOTONES
+*/
+
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* 
+   BUSCADOR Y FILTROS
+ */
+
+#buscar {
+    margin-bottom: 15px;
+}
+
+#filtroTipo,
+#filtroGenero,
+#filtroPlataforma {
+    margin-bottom: 10px;
+}
+
+/* 
+   CONTENEDOR DE TARJETAS
+ */
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* 
+   TARJETA
+*/
+
+.card {
+    width: 300px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    padding: 15px;
+    box-shadow: 2px 2px 5px lightgray;
+}
+
+/*
+   TITULO DE LA TARJETA
+ */
+
+.card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+/*
+   TEXTO DE LA TARJETA
+*/
+
+.card p {
+    margin: 6px 0;
+}
+/*
+   BOTONES DE LA TARJETA
+*/
+
+.card button {
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+/*
+   BOTON ELIMINAR
+*/
+
+.card button:last-child {
+    background-color: #e74c3c;
+}
+
+.card button:last-child:hover {
+    background-color: #c0392b;
+}
+
+/* 
+   LINEA SEPARADORA
+*/
+
+hr {
+    margin: 30px 0;
+}

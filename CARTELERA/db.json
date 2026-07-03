@@ -1,0 +1,44 @@
+{
+  "catalogo": [
+    {
+      "id": "1",
+      "titulo": "Avengers Endgame",
+      "tipo": "Película",
+      "genero": "Acción",
+      "plataforma": "Disney+",
+      "puntuacion": 10,
+      "lista": "Favoritas",
+      "comentario": "Excelente cierre para la saga."
+    },
+    {
+      "id": "2",
+      "titulo": "Breaking Bad",
+      "tipo": "Serie",
+      "genero": "Drama",
+      "plataforma": "Netflix",
+      "puntuacion": 10,
+      "lista": "Favoritas",
+      "comentario": "Una de las mejores series."
+    },
+    {
+      "id": "3",
+      "titulo": "Interstellar",
+      "tipo": "Película",
+      "genero": "Ciencia Ficción",
+      "plataforma": "Prime Video",
+      "puntuacion": 9,
+      "lista": "Pendientes",
+      "comentario": "Muy recomendada."
+    },
+    {
+      "id": "Bfn4ZOsMG-k",
+      "titulo": "Avatar",
+      "tipo": "Película",
+      "genero": "Ciencia Ficción",
+      "plataforma": "Disney+",
+      "puntuacion": 9,
+      "lista": "Favoritas",
+      "comentario": "Excelente"
+    }
+  ]
+}
